@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heavenly Bites Bakery - Roti, Kue & Pastry Terbaik</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header id="header">
+        <div class="logo">Heavenly Bites Bakery</div>
+        <nav>
+            <a href="#hero">Beranda</a>
+            <a href="#products">Produk</a>
+            <a href="#about">Tentang Kami</a>
+            <a href="#contact">Kontak</a>
+        </nav>
+        <div class="nav-icons">
+            <i class="fas fa-shopping-cart"></i>
+            <i class="fas fa-user-circle"></i>
+            <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+        </div>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1 class="fade-in-text">Citarasa Surgawi di Setiap Gigitan</h1>
+            <p class="fade-in-text delay-1">Sajikan kehangatan dan kebahagiaan dengan koleksi roti, kue, dan *pastry* premium kami.</p>
+            <button class="cta-button pulse-animation" onclick="redirectToWhatsapp()">Pesan Sekarang!</button>
+        </div>
+    </section>
+
+    <section id="products" class="products-section">
+        <h2>✨ Koleksi Pilihan Kami</h2>
+        <div class="product-grid">
+            <div class="product-card animate-up">
+                <img src="images/4.png" alt="Croissant dan Pastry">
+                <h3>Pastry & Croissant</h3>
+                <p>Lapisan renyah dengan isian mewah. Sempurna untuk sarapan atau camilan sore.</p>
+                <span class="price">Mulai dari Rp 18.000</span>
+                <button class="card-buy-btn" onclick="redirectToWhatsapp('Pastry & Croissant')"><i class="fas fa-cart-plus"></i> Beli</button>
+            </div>
+            
+            <div class="product-card animate-up">
+                <img src="images/6.png" alt="Fruit Tarts">
+                <h3>Fruit Tarts Segar</h3>
+                <p>Kulit tart mentega dengan krim *custard* lembut dan buah-buahan segar.</p>
+                <span class="price">Mulai dari Rp 25.000</span>
+                <button class="card-buy-btn" onclick="redirectToWhatsapp('Fruit Tarts')"><i class="fas fa-cart-plus"></i> Beli</button>
+            </div>
+
+            <div class="product-card animate-up">
+                <img src="images/5.png" alt="Cupcakes">
+                <h3>Aneka Cupcakes</h3>
+                <p>Manis, *moist*, dan berhias cantik. Pilihan sempurna untuk perayaan kecil.</p>
+                <span class="price">Mulai dari Rp 15.000</span>
+                <button class="card-buy-btn" onclick="redirectToWhatsapp('Cupcakes')"><i class="fas fa-cart-plus"></i> Beli</button>
+            </div>
+
+            <div class="product-card animate-up">
+                <img src="images/1.png" alt="Roti Artisanal">
+                <h3>Roti Artisanal</h3>
+                <p>Roti panggang otentik dengan tekstur dan aroma yang memikat. Klasik yang tak lekang waktu.</p>
+                <span class="price">Mulai dari Rp 30.000</span>
+                <button class="card-buy-btn" onclick="redirectToWhatsapp('Roti Artisanal')"><i class="fas fa-cart-plus"></i> Beli</button>
+            </div>
+            
+            <div class="product-card animate-up">
+                <img src="images/2.png" alt="Aneka Kukis">
+                <h3>Kukis Premium</h3>
+                <p>Pilihan kukis dengan berbagai rasa: *Chocochip*, *Oatmeal*, *Red Velvet*, dan lainnya.</p>
+                <span class="price">Mulai dari Rp 12.000</span>
+                <button class="card-buy-btn" onclick="redirectToWhatsapp('Kukis')"><i class="fas fa-cart-plus"></i> Beli</button>
+            </div>
+
+            <div class="product-card animate-up">
+                <img src="images/3.png" alt="Kue Ulang Tahun">
+                <h3>Kue Spesial Ulang Tahun</h3>
+                <p>Pesan kue kustom untuk hari spesial Anda. Desain cantik, rasa tak terlupakan.</p>
+                <span class="price">Mulai dari Rp 250.000</span>
+                <button class="card-buy-btn" onclick="redirectToWhatsapp('Kue Ulang Tahun')"><i class="fas fa-cart-plus"></i> Beli</button>
+            </div>
+        </div>
+    </section>
+    
+    <section id="about" class="about-section">
+        <h2>❤️ Mengapa Memilih Kami?</h2>
+        <div class="about-content">
+            <div class="about-item">
+                <i class="fas fa-leaf icon-large"></i>
+                <h3>Bahan Baku Terbaik</h3>
+                <p>Kami hanya menggunakan bahan-bahan berkualitas tinggi, segar, dan tanpa pengawet.</p>
+            </div>
+            <div class="about-item">
+                <i class="fas fa-award icon-large"></i>
+                <h3>Resep Klasik</h3>
+                <p>Setiap produk dibuat dengan resep otentik yang telah disempurnakan selama bertahun-tahun.</p>
+            </div>
+            <div class="about-item">
+                <i class="fas fa-truck icon-large"></i>
+                <h3>Pengiriman Cepat</h3>
+                <p>Kami memastikan pesanan Anda sampai dalam kondisi sempurna dan tepat waktu.</p>
+            </div>
+        </div>
+    </section>
+    
+    <footer id="contact">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Heavenly Bites Bakery</h3>
+                <p>Sajikan kehangatan. Sebarkan kebahagiaan.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Kontak Kami</h3>
+                <p><i class="fas fa-envelope"></i> Email: michellinjanika@gmail.com</p>
+                <p><i class="fab fa-whatsapp"></i> Whatsapp: 083890492680</p>
+            </div>
+            <div class="footer-section social-links">
+                <h3>Ikuti Kami</h3>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Heavenly Bites Bakery. Dibuat dengan cinta oleh Nindy Michellin Janika.</p>
+        </div>
+    </footer>
+
+    <a href="#" id="mobile-buy-button" class="mobile-cta-btn" onclick="redirectToWhatsapp('Pemesanan Umum')">
+        <i class="fas fa-shopping-basket"></i> Beli Sekarang
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
